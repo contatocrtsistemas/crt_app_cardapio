@@ -1,0 +1,13 @@
+io.flutter.plugins.webviewflutter.webview_flutter_android-jetified-annotation-experimental-1.1.0-0 /home/rod/.gradle/caches/transforms-3/0ee9e38e81120acb405b16317f88005e/transformed/jetified-annotation-experimental-1.1.0/res
+io.flutter.plugins.webviewflutter.webview_flutter_android-jetified-window-java-1.0.0-beta04-1 /home/rod/.gradle/caches/transforms-3/52327bdbb6080289c26b0e652865ef2f/transformed/jetified-window-java-1.0.0-beta04/res
+io.flutter.plugins.webviewflutter.webview_flutter_android-webkit-1.7.0-2 /home/rod/.gradle/caches/transforms-3/6f66c43e9c7ca2ca2d55f7269f268595/transformed/webkit-1.7.0/res
+io.flutter.plugins.webviewflutter.webview_flutter_android-jetified-window-1.0.0-beta04-3 /home/rod/.gradle/caches/transforms-3/78fbd64af62dbdf102ba7c817970421b/transformed/jetified-window-1.0.0-beta04/res
+io.flutter.plugins.webviewflutter.webview_flutter_android-core-1.6.0-4 /home/rod/.gradle/caches/transforms-3/7c1d12144b2ebda7a6da3814a09658ad/transformed/core-1.6.0/res
+io.flutter.plugins.webviewflutter.webview_flutter_android-main-5 /home/rod/.pub-cache/hosted/pub.dev/webview_flutter_android-3.16.0/android/src/main/res
+io.flutter.plugins.webviewflutter.webview_flutter_android-release-6 /home/rod/.pub-cache/hosted/pub.dev/webview_flutter_android-3.16.0/android/src/release/res
+io.flutter.plugins.webviewflutter.webview_flutter_android-pngs-7 /home/rod/Documentos/crt_app_cardapio/build/webview_flutter_android/generated/res/pngs/release
+io.flutter.plugins.webviewflutter.webview_flutter_android-resValues-8 /home/rod/Documentos/crt_app_cardapio/build/webview_flutter_android/generated/res/resValues/release
+io.flutter.plugins.webviewflutter.webview_flutter_android-rs-9 /home/rod/Documentos/crt_app_cardapio/build/webview_flutter_android/generated/res/rs/release
+io.flutter.plugins.webviewflutter.webview_flutter_android-mergeReleaseResources-10 /home/rod/Documentos/crt_app_cardapio/build/webview_flutter_android/intermediates/incremental/release/mergeReleaseResources/merged.dir
+io.flutter.plugins.webviewflutter.webview_flutter_android-mergeReleaseResources-11 /home/rod/Documentos/crt_app_cardapio/build/webview_flutter_android/intermediates/incremental/release/mergeReleaseResources/stripped.dir
+io.flutter.plugins.webviewflutter.webview_flutter_android-merged_res-12 /home/rod/Documentos/crt_app_cardapio/build/webview_flutter_android/intermediates/merged_res/release

@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.crtsistemas.cardapio.crt_app_cardapio.app-mergeReleaseResources-27:/values-hdpi-v4/values-hdpi-v4.xml",
+            "map": [
+                {
+                    "source": "/home/rod/.gradle/caches/transforms-3/0a894b43de41ded55d242ec38becce46/transformed/appcompat-1.6.1/res/values-hdpi-v4/values-hdpi-v4.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "6",
+                        "endColumns": "13",
+                        "endOffsets": "327"
+                    }
+                }
+            ]
+        }
+    ]
+}

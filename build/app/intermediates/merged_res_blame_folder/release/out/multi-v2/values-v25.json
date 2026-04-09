@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.crtsistemas.cardapio.crt_app_cardapio.app-mergeReleaseResources-27:/values-v25/values-v25.xml",
+            "map": [
+                {
+                    "source": "/home/rod/.gradle/caches/transforms-3/0a894b43de41ded55d242ec38becce46/transformed/appcompat-1.6.1/res/values-v25/values-v25.xml",
+                    "from": {
+                        "startLines": "2,3,4,6",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "55,126,209,308",
+                        "endLines": "2,3,5,7",
+                        "endColumns": "70,82,12,12",
+                        "endOffsets": "121,204,303,414"
+                    }
+                }
+            ]
+        }
+    ]
+}

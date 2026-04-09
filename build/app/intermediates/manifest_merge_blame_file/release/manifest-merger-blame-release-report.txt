@@ -1,0 +1,436 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.crtsistemas.cardapio.crt_app_cardapio"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+8-->/home/rod/Documentos/crt_app_cardapio/android/app/src/main/AndroidManifest.xml
+9        android:targetSdkVersion="34" />
+9-->/home/rod/Documentos/crt_app_cardapio/android/app/src/main/AndroidManifest.xml
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->/home/rod/Documentos/crt_app_cardapio/android/app/src/main/AndroidManifest.xml:35:5-67
+11-->/home/rod/Documentos/crt_app_cardapio/android/app/src/main/AndroidManifest.xml:35:22-64
+12    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+12-->/home/rod/Documentos/crt_app_cardapio/android/app/src/main/AndroidManifest.xml:36:5-76
+12-->/home/rod/Documentos/crt_app_cardapio/android/app/src/main/AndroidManifest.xml:36:22-73
+13    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+13-->/home/rod/Documentos/crt_app_cardapio/android/app/src/main/AndroidManifest.xml:37:5-79
+13-->/home/rod/Documentos/crt_app_cardapio/android/app/src/main/AndroidManifest.xml:37:22-76
+14    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+14-->/home/rod/Documentos/crt_app_cardapio/android/app/src/main/AndroidManifest.xml:38:5-80
+14-->/home/rod/Documentos/crt_app_cardapio/android/app/src/main/AndroidManifest.xml:38:22-77
+15    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+15-->/home/rod/Documentos/crt_app_cardapio/android/app/src/main/AndroidManifest.xml:39:5-81
+15-->/home/rod/Documentos/crt_app_cardapio/android/app/src/main/AndroidManifest.xml:39:22-78
+16
+17    <!-- See https://developer.android.com/training/package-visibility -->
+18    <queries>
+18-->[:flutter_downloader] /home/rod/Documentos/crt_app_cardapio/build/flutter_downloader/intermediates/merged_manifest/release/AndroidManifest.xml:10:5-14:15
+19        <intent>
+19-->[:flutter_downloader] /home/rod/Documentos/crt_app_cardapio/build/flutter_downloader/intermediates/merged_manifest/release/AndroidManifest.xml:11:9-13:18
+20            <action android:name="android.intent.action.VIEW" />
+20-->[:flutter_downloader] /home/rod/Documentos/crt_app_cardapio/build/flutter_downloader/intermediates/merged_manifest/release/AndroidManifest.xml:12:13-65
+20-->[:flutter_downloader] /home/rod/Documentos/crt_app_cardapio/build/flutter_downloader/intermediates/merged_manifest/release/AndroidManifest.xml:12:21-62
+21        </intent>
+22        <intent>
+22-->[:flutter_inappwebview_android] /home/rod/Documentos/crt_app_cardapio/build/flutter_inappwebview_android/intermediates/merged_manifest/release/AndroidManifest.xml:10:9-12:18
+23            <action android:name="android.support.customtabs.action.CustomTabsService" />
+23-->[:flutter_inappwebview_android] /home/rod/Documentos/crt_app_cardapio/build/flutter_inappwebview_android/intermediates/merged_manifest/release/AndroidManifest.xml:11:13-90
+23-->[:flutter_inappwebview_android] /home/rod/Documentos/crt_app_cardapio/build/flutter_inappwebview_android/intermediates/merged_manifest/release/AndroidManifest.xml:11:21-87
+24        </intent>
+25    </queries>
+26
+27    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+27-->[:flutter_downloader] /home/rod/Documentos/crt_app_cardapio/build/flutter_downloader/intermediates/merged_manifest/release/AndroidManifest.xml:16:5-77
+27-->[:flutter_downloader] /home/rod/Documentos/crt_app_cardapio/build/flutter_downloader/intermediates/merged_manifest/release/AndroidManifest.xml:16:22-74
+28    <uses-permission android:name="android.permission.WAKE_LOCK" />
+28-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:25:5-68
+28-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:25:22-65
+29    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+29-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:27:5-81
+29-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:27:22-78
+30    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+30-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:28:5-77
+30-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:28:22-74
+31
+32    <permission
+32-->[androidx.core:core:1.10.1] /home/rod/.gradle/caches/transforms-3/cc265107ddfcad9b8f6c9f346fa905d3/transformed/core-1.10.1/AndroidManifest.xml:22:5-24:47
+33        android:name="com.crtsistemas.cardapio.crt_app_cardapio.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+33-->[androidx.core:core:1.10.1] /home/rod/.gradle/caches/transforms-3/cc265107ddfcad9b8f6c9f346fa905d3/transformed/core-1.10.1/AndroidManifest.xml:23:9-81
+34        android:protectionLevel="signature" />
+34-->[androidx.core:core:1.10.1] /home/rod/.gradle/caches/transforms-3/cc265107ddfcad9b8f6c9f346fa905d3/transformed/core-1.10.1/AndroidManifest.xml:24:9-44
+35
+36    <uses-permission android:name="com.crtsistemas.cardapio.crt_app_cardapio.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+36-->[androidx.core:core:1.10.1] /home/rod/.gradle/caches/transforms-3/cc265107ddfcad9b8f6c9f346fa905d3/transformed/core-1.10.1/AndroidManifest.xml:26:5-97
+36-->[androidx.core:core:1.10.1] /home/rod/.gradle/caches/transforms-3/cc265107ddfcad9b8f6c9f346fa905d3/transformed/core-1.10.1/AndroidManifest.xml:26:22-94
+37
+38    <application
+39        android:name="android.app.Application"
+39-->/home/rod/Documentos/crt_app_cardapio/android/app/src/main/AndroidManifest.xml:5:9-42
+40        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+40-->[androidx.core:core:1.10.1] /home/rod/.gradle/caches/transforms-3/cc265107ddfcad9b8f6c9f346fa905d3/transformed/core-1.10.1/AndroidManifest.xml:28:18-86
+41        android:icon="@mipmap/launcher_icon"
+41-->/home/rod/Documentos/crt_app_cardapio/android/app/src/main/AndroidManifest.xml:6:9-45
+42        android:label="Cardápio CRT v1.3"
+42-->/home/rod/Documentos/crt_app_cardapio/android/app/src/main/AndroidManifest.xml:3:9-42
+43        android:usesCleartextTraffic="true" >
+43-->/home/rod/Documentos/crt_app_cardapio/android/app/src/main/AndroidManifest.xml:4:9-44
+44        <activity
+44-->/home/rod/Documentos/crt_app_cardapio/android/app/src/main/AndroidManifest.xml:7:9-27:20
+45            android:name="com.crtsistemas.cardapio.crt_app_cardapio.MainActivity"
+45-->/home/rod/Documentos/crt_app_cardapio/android/app/src/main/AndroidManifest.xml:8:13-41
+46            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|smallestScreenSize|locale|layoutDirection|fontScale|screenLayout|density|uiMode"
+46-->/home/rod/Documentos/crt_app_cardapio/android/app/src/main/AndroidManifest.xml:12:13-163
+47            android:exported="true"
+47-->/home/rod/Documentos/crt_app_cardapio/android/app/src/main/AndroidManifest.xml:9:13-36
+48            android:hardwareAccelerated="true"
+48-->/home/rod/Documentos/crt_app_cardapio/android/app/src/main/AndroidManifest.xml:13:13-47
+49            android:launchMode="singleTop"
+49-->/home/rod/Documentos/crt_app_cardapio/android/app/src/main/AndroidManifest.xml:10:13-43
+50            android:theme="@style/LaunchTheme"
+50-->/home/rod/Documentos/crt_app_cardapio/android/app/src/main/AndroidManifest.xml:11:13-47
+51            android:windowSoftInputMode="adjustResize" >
+51-->/home/rod/Documentos/crt_app_cardapio/android/app/src/main/AndroidManifest.xml:14:13-55
+52
+53            <!--
+54                 Specifies an Android theme to apply to this Activity as soon as
+55                 the Android process has started. This theme is visible to the user
+56                 while the Flutter UI initializes. After that, this theme continues
+57                 to determine the Window background behind the Flutter UI.
+58            -->
+59            <meta-data
+59-->/home/rod/Documentos/crt_app_cardapio/android/app/src/main/AndroidManifest.xml:19:13-22:17
+60                android:name="io.flutter.embedding.android.NormalTheme"
+60-->/home/rod/Documentos/crt_app_cardapio/android/app/src/main/AndroidManifest.xml:20:15-70
+61                android:resource="@style/NormalTheme" />
+61-->/home/rod/Documentos/crt_app_cardapio/android/app/src/main/AndroidManifest.xml:21:15-52
+62
+63            <intent-filter>
+63-->/home/rod/Documentos/crt_app_cardapio/android/app/src/main/AndroidManifest.xml:23:13-26:29
+64                <action android:name="android.intent.action.MAIN" />
+64-->/home/rod/Documentos/crt_app_cardapio/android/app/src/main/AndroidManifest.xml:24:17-68
+64-->/home/rod/Documentos/crt_app_cardapio/android/app/src/main/AndroidManifest.xml:24:25-66
+65
+66                <category android:name="android.intent.category.LAUNCHER" />
+66-->/home/rod/Documentos/crt_app_cardapio/android/app/src/main/AndroidManifest.xml:25:17-76
+66-->/home/rod/Documentos/crt_app_cardapio/android/app/src/main/AndroidManifest.xml:25:27-74
+67            </intent-filter>
+68        </activity>
+69        <!--
+70             Don't delete the meta-data below.
+71             This is used by the Flutter tool to generate GeneratedPluginRegistrant.java
+72        -->
+73        <meta-data
+73-->/home/rod/Documentos/crt_app_cardapio/android/app/src/main/AndroidManifest.xml:30:9-32:33
+74            android:name="flutterEmbedding"
+74-->/home/rod/Documentos/crt_app_cardapio/android/app/src/main/AndroidManifest.xml:31:13-44
+75            android:value="2" />
+75-->/home/rod/Documentos/crt_app_cardapio/android/app/src/main/AndroidManifest.xml:32:13-30
+76
+77        <activity
+77-->[:flutter_inappwebview_android] /home/rod/Documentos/crt_app_cardapio/build/flutter_inappwebview_android/intermediates/merged_manifest/release/AndroidManifest.xml:16:9-20:47
+78            android:name="com.pichillilorenzo.flutter_inappwebview_android.in_app_browser.InAppBrowserActivity"
+78-->[:flutter_inappwebview_android] /home/rod/Documentos/crt_app_cardapio/build/flutter_inappwebview_android/intermediates/merged_manifest/release/AndroidManifest.xml:17:13-112
+79            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|locale|layoutDirection|fontScale|screenLayout|density"
+79-->[:flutter_inappwebview_android] /home/rod/Documentos/crt_app_cardapio/build/flutter_inappwebview_android/intermediates/merged_manifest/release/AndroidManifest.xml:18:13-137
+80            android:exported="false"
+80-->[:flutter_inappwebview_android] /home/rod/Documentos/crt_app_cardapio/build/flutter_inappwebview_android/intermediates/merged_manifest/release/AndroidManifest.xml:19:13-37
+81            android:theme="@style/AppTheme" />
+81-->[:flutter_inappwebview_android] /home/rod/Documentos/crt_app_cardapio/build/flutter_inappwebview_android/intermediates/merged_manifest/release/AndroidManifest.xml:20:13-44
+82        <activity
+82-->[:flutter_inappwebview_android] /home/rod/Documentos/crt_app_cardapio/build/flutter_inappwebview_android/intermediates/merged_manifest/release/AndroidManifest.xml:21:9-24:55
+83            android:name="com.pichillilorenzo.flutter_inappwebview_android.chrome_custom_tabs.ChromeCustomTabsActivity"
+83-->[:flutter_inappwebview_android] /home/rod/Documentos/crt_app_cardapio/build/flutter_inappwebview_android/intermediates/merged_manifest/release/AndroidManifest.xml:22:13-120
+84            android:exported="false"
+84-->[:flutter_inappwebview_android] /home/rod/Documentos/crt_app_cardapio/build/flutter_inappwebview_android/intermediates/merged_manifest/release/AndroidManifest.xml:23:13-37
+85            android:theme="@style/ThemeTransparent" />
+85-->[:flutter_inappwebview_android] /home/rod/Documentos/crt_app_cardapio/build/flutter_inappwebview_android/intermediates/merged_manifest/release/AndroidManifest.xml:24:13-52
+86        <activity
+86-->[:flutter_inappwebview_android] /home/rod/Documentos/crt_app_cardapio/build/flutter_inappwebview_android/intermediates/merged_manifest/release/AndroidManifest.xml:25:9-28:55
+87            android:name="com.pichillilorenzo.flutter_inappwebview_android.chrome_custom_tabs.TrustedWebActivity"
+87-->[:flutter_inappwebview_android] /home/rod/Documentos/crt_app_cardapio/build/flutter_inappwebview_android/intermediates/merged_manifest/release/AndroidManifest.xml:26:13-114
+88            android:exported="false"
+88-->[:flutter_inappwebview_android] /home/rod/Documentos/crt_app_cardapio/build/flutter_inappwebview_android/intermediates/merged_manifest/release/AndroidManifest.xml:27:13-37
+89            android:theme="@style/ThemeTransparent" />
+89-->[:flutter_inappwebview_android] /home/rod/Documentos/crt_app_cardapio/build/flutter_inappwebview_android/intermediates/merged_manifest/release/AndroidManifest.xml:28:13-52
+90        <activity
+90-->[:flutter_inappwebview_android] /home/rod/Documentos/crt_app_cardapio/build/flutter_inappwebview_android/intermediates/merged_manifest/release/AndroidManifest.xml:29:9-33:55
+91            android:name="com.pichillilorenzo.flutter_inappwebview_android.chrome_custom_tabs.ChromeCustomTabsActivitySingleInstance"
+91-->[:flutter_inappwebview_android] /home/rod/Documentos/crt_app_cardapio/build/flutter_inappwebview_android/intermediates/merged_manifest/release/AndroidManifest.xml:30:13-134
+92            android:exported="false"
+92-->[:flutter_inappwebview_android] /home/rod/Documentos/crt_app_cardapio/build/flutter_inappwebview_android/intermediates/merged_manifest/release/AndroidManifest.xml:31:13-37
+93            android:launchMode="singleInstance"
+93-->[:flutter_inappwebview_android] /home/rod/Documentos/crt_app_cardapio/build/flutter_inappwebview_android/intermediates/merged_manifest/release/AndroidManifest.xml:32:13-48
+94            android:theme="@style/ThemeTransparent" />
+94-->[:flutter_inappwebview_android] /home/rod/Documentos/crt_app_cardapio/build/flutter_inappwebview_android/intermediates/merged_manifest/release/AndroidManifest.xml:33:13-52
+95        <activity
+95-->[:flutter_inappwebview_android] /home/rod/Documentos/crt_app_cardapio/build/flutter_inappwebview_android/intermediates/merged_manifest/release/AndroidManifest.xml:34:9-38:55
+96            android:name="com.pichillilorenzo.flutter_inappwebview_android.chrome_custom_tabs.TrustedWebActivitySingleInstance"
+96-->[:flutter_inappwebview_android] /home/rod/Documentos/crt_app_cardapio/build/flutter_inappwebview_android/intermediates/merged_manifest/release/AndroidManifest.xml:35:13-128
+97            android:exported="false"
+97-->[:flutter_inappwebview_android] /home/rod/Documentos/crt_app_cardapio/build/flutter_inappwebview_android/intermediates/merged_manifest/release/AndroidManifest.xml:36:13-37
+98            android:launchMode="singleInstance"
+98-->[:flutter_inappwebview_android] /home/rod/Documentos/crt_app_cardapio/build/flutter_inappwebview_android/intermediates/merged_manifest/release/AndroidManifest.xml:37:13-48
+99            android:theme="@style/ThemeTransparent" />
+99-->[:flutter_inappwebview_android] /home/rod/Documentos/crt_app_cardapio/build/flutter_inappwebview_android/intermediates/merged_manifest/release/AndroidManifest.xml:38:13-52
+100
+101        <receiver
+101-->[:flutter_inappwebview_android] /home/rod/Documentos/crt_app_cardapio/build/flutter_inappwebview_android/intermediates/merged_manifest/release/AndroidManifest.xml:40:9-43:40
+102            android:name="com.pichillilorenzo.flutter_inappwebview_android.chrome_custom_tabs.ActionBroadcastReceiver"
+102-->[:flutter_inappwebview_android] /home/rod/Documentos/crt_app_cardapio/build/flutter_inappwebview_android/intermediates/merged_manifest/release/AndroidManifest.xml:41:13-119
+103            android:enabled="true"
+103-->[:flutter_inappwebview_android] /home/rod/Documentos/crt_app_cardapio/build/flutter_inappwebview_android/intermediates/merged_manifest/release/AndroidManifest.xml:42:13-35
+104            android:exported="false" />
+104-->[:flutter_inappwebview_android] /home/rod/Documentos/crt_app_cardapio/build/flutter_inappwebview_android/intermediates/merged_manifest/release/AndroidManifest.xml:43:13-37
+105
+106        <meta-data
+106-->[:flutter_inappwebview_android] /home/rod/Documentos/crt_app_cardapio/build/flutter_inappwebview_android/intermediates/merged_manifest/release/AndroidManifest.xml:45:9-47:36
+107            android:name="io.flutter.embedded_views_preview"
+107-->[:flutter_inappwebview_android] /home/rod/Documentos/crt_app_cardapio/build/flutter_inappwebview_android/intermediates/merged_manifest/release/AndroidManifest.xml:46:13-61
+108            android:value="true" />
+108-->[:flutter_inappwebview_android] /home/rod/Documentos/crt_app_cardapio/build/flutter_inappwebview_android/intermediates/merged_manifest/release/AndroidManifest.xml:47:13-33
+109
+110        <activity
+110-->[:url_launcher_android] /home/rod/Documentos/crt_app_cardapio/build/url_launcher_android/intermediates/merged_manifest/release/AndroidManifest.xml:10:9-13:74
+111            android:name="io.flutter.plugins.urllauncher.WebViewActivity"
+111-->[:url_launcher_android] /home/rod/Documentos/crt_app_cardapio/build/url_launcher_android/intermediates/merged_manifest/release/AndroidManifest.xml:11:13-74
+112            android:exported="false"
+112-->[:url_launcher_android] /home/rod/Documentos/crt_app_cardapio/build/url_launcher_android/intermediates/merged_manifest/release/AndroidManifest.xml:12:13-37
+113            android:theme="@android:style/Theme.NoTitleBar.Fullscreen" />
+113-->[:url_launcher_android] /home/rod/Documentos/crt_app_cardapio/build/url_launcher_android/intermediates/merged_manifest/release/AndroidManifest.xml:13:13-71
+114
+115        <uses-library
+115-->[androidx.window:window:1.0.0-beta04] /home/rod/.gradle/caches/transforms-3/78fbd64af62dbdf102ba7c817970421b/transformed/jetified-window-1.0.0-beta04/AndroidManifest.xml:25:9-27:40
+116            android:name="androidx.window.extensions"
+116-->[androidx.window:window:1.0.0-beta04] /home/rod/.gradle/caches/transforms-3/78fbd64af62dbdf102ba7c817970421b/transformed/jetified-window-1.0.0-beta04/AndroidManifest.xml:26:13-54
+117            android:required="false" />
+117-->[androidx.window:window:1.0.0-beta04] /home/rod/.gradle/caches/transforms-3/78fbd64af62dbdf102ba7c817970421b/transformed/jetified-window-1.0.0-beta04/AndroidManifest.xml:27:13-37
+118        <uses-library
+118-->[androidx.window:window:1.0.0-beta04] /home/rod/.gradle/caches/transforms-3/78fbd64af62dbdf102ba7c817970421b/transformed/jetified-window-1.0.0-beta04/AndroidManifest.xml:28:9-30:40
+119            android:name="androidx.window.sidecar"
+119-->[androidx.window:window:1.0.0-beta04] /home/rod/.gradle/caches/transforms-3/78fbd64af62dbdf102ba7c817970421b/transformed/jetified-window-1.0.0-beta04/AndroidManifest.xml:29:13-51
+120            android:required="false" />
+120-->[androidx.window:window:1.0.0-beta04] /home/rod/.gradle/caches/transforms-3/78fbd64af62dbdf102ba7c817970421b/transformed/jetified-window-1.0.0-beta04/AndroidManifest.xml:30:13-37
+121
+122        <provider
+122-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:31:9-39:20
+123            android:name="androidx.startup.InitializationProvider"
+123-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:32:13-67
+124            android:authorities="com.crtsistemas.cardapio.crt_app_cardapio.androidx-startup"
+124-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:33:13-68
+125            android:exported="false" >
+125-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:34:13-37
+126            <meta-data
+126-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:36:13-38:52
+127                android:name="androidx.work.WorkManagerInitializer"
+127-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:37:17-68
+128                android:value="androidx.startup" />
+128-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:38:17-49
+129            <meta-data
+129-->[androidx.emoji2:emoji2:1.2.0] /home/rod/.gradle/caches/transforms-3/b707eb6ca427186bce3f6f49a7313850/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+130                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+130-->[androidx.emoji2:emoji2:1.2.0] /home/rod/.gradle/caches/transforms-3/b707eb6ca427186bce3f6f49a7313850/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:30:17-75
+131                android:value="androidx.startup" />
+131-->[androidx.emoji2:emoji2:1.2.0] /home/rod/.gradle/caches/transforms-3/b707eb6ca427186bce3f6f49a7313850/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:31:17-49
+132            <meta-data
+132-->[androidx.lifecycle:lifecycle-process:2.4.1] /home/rod/.gradle/caches/transforms-3/fb57a5fb839d3c9b7baf9dd61b570aa3/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:31:13-33:52
+133                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+133-->[androidx.lifecycle:lifecycle-process:2.4.1] /home/rod/.gradle/caches/transforms-3/fb57a5fb839d3c9b7baf9dd61b570aa3/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:32:17-78
+134                android:value="androidx.startup" />
+134-->[androidx.lifecycle:lifecycle-process:2.4.1] /home/rod/.gradle/caches/transforms-3/fb57a5fb839d3c9b7baf9dd61b570aa3/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:33:17-49
+135        </provider>
+136
+137        <service
+137-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:41:9-46:35
+138            android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"
+138-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:42:13-88
+139            android:directBootAware="false"
+139-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:43:13-44
+140            android:enabled="@bool/enable_system_alarm_service_default"
+140-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:44:13-72
+141            android:exported="false" />
+141-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:45:13-37
+142        <service
+142-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:47:9-53:35
+143            android:name="androidx.work.impl.background.systemjob.SystemJobService"
+143-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:48:13-84
+144            android:directBootAware="false"
+144-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:49:13-44
+145            android:enabled="@bool/enable_system_job_service_default"
+145-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:50:13-70
+146            android:exported="true"
+146-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:51:13-36
+147            android:permission="android.permission.BIND_JOB_SERVICE" />
+147-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:52:13-69
+148        <service
+148-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:54:9-59:35
+149            android:name="androidx.work.impl.foreground.SystemForegroundService"
+149-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:55:13-81
+150            android:directBootAware="false"
+150-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:56:13-44
+151            android:enabled="@bool/enable_system_foreground_service_default"
+151-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:57:13-77
+152            android:exported="false" />
+152-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:58:13-37
+153
+154        <receiver
+154-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:61:9-66:35
+155            android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
+155-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:62:13-88
+156            android:directBootAware="false"
+156-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:63:13-44
+157            android:enabled="true"
+157-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:64:13-35
+158            android:exported="false" />
+158-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:65:13-37
+159        <receiver
+159-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:67:9-77:20
+160            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy"
+160-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:68:13-106
+161            android:directBootAware="false"
+161-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:69:13-44
+162            android:enabled="false"
+162-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:70:13-36
+163            android:exported="false" >
+163-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:71:13-37
+164            <intent-filter>
+164-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:73:13-76:29
+165                <action android:name="android.intent.action.ACTION_POWER_CONNECTED" />
+165-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:74:17-87
+165-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:74:25-84
+166                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED" />
+166-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:75:17-90
+166-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:75:25-87
+167            </intent-filter>
+168        </receiver>
+169        <receiver
+169-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:78:9-88:20
+170            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy"
+170-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:79:13-104
+171            android:directBootAware="false"
+171-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:80:13-44
+172            android:enabled="false"
+172-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:81:13-36
+173            android:exported="false" >
+173-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:82:13-37
+174            <intent-filter>
+174-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:84:13-87:29
+175                <action android:name="android.intent.action.BATTERY_OKAY" />
+175-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:85:17-77
+175-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:85:25-74
+176                <action android:name="android.intent.action.BATTERY_LOW" />
+176-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:86:17-76
+176-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:86:25-73
+177            </intent-filter>
+178        </receiver>
+179        <receiver
+179-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:89:9-99:20
+180            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy"
+180-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:90:13-104
+181            android:directBootAware="false"
+181-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:91:13-44
+182            android:enabled="false"
+182-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:92:13-36
+183            android:exported="false" >
+183-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:93:13-37
+184            <intent-filter>
+184-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:95:13-98:29
+185                <action android:name="android.intent.action.DEVICE_STORAGE_LOW" />
+185-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:96:17-83
+185-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:96:25-80
+186                <action android:name="android.intent.action.DEVICE_STORAGE_OK" />
+186-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:97:17-82
+186-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:97:25-79
+187            </intent-filter>
+188        </receiver>
+189        <receiver
+189-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:100:9-109:20
+190            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy"
+190-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:101:13-103
+191            android:directBootAware="false"
+191-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:102:13-44
+192            android:enabled="false"
+192-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:103:13-36
+193            android:exported="false" >
+193-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:104:13-37
+194            <intent-filter>
+194-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:106:13-108:29
+195                <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+195-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:107:17-79
+195-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:107:25-76
+196            </intent-filter>
+197        </receiver>
+198        <receiver
+198-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:110:9-121:20
+199            android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+199-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:111:13-88
+200            android:directBootAware="false"
+200-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:112:13-44
+201            android:enabled="false"
+201-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:113:13-36
+202            android:exported="false" >
+202-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:114:13-37
+203            <intent-filter>
+203-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:116:13-120:29
+204                <action android:name="android.intent.action.BOOT_COMPLETED" />
+204-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:117:17-79
+204-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:117:25-76
+205                <action android:name="android.intent.action.TIME_SET" />
+205-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:118:17-73
+205-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:118:25-70
+206                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+206-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:119:17-81
+206-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:119:25-78
+207            </intent-filter>
+208        </receiver>
+209        <receiver
+209-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:122:9-131:20
+210            android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver"
+210-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:123:13-99
+211            android:directBootAware="false"
+211-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:124:13-44
+212            android:enabled="@bool/enable_system_alarm_service_default"
+212-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:125:13-72
+213            android:exported="false" >
+213-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:126:13-37
+214            <intent-filter>
+214-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:128:13-130:29
+215                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies" />
+215-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:129:17-98
+215-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:129:25-95
+216            </intent-filter>
+217        </receiver>
+218        <receiver
+218-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:132:9-142:20
+219            android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+219-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:133:13-78
+220            android:directBootAware="false"
+220-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:134:13-44
+221            android:enabled="true"
+221-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:135:13-35
+222            android:exported="true"
+222-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:136:13-36
+223            android:permission="android.permission.DUMP" >
+223-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:137:13-57
+224            <intent-filter>
+224-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:139:13-141:29
+225                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS" />
+225-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:140:17-88
+225-->[androidx.work:work-runtime:2.7.1] /home/rod/.gradle/caches/transforms-3/fb03d3bd37798934415919e6ac57275e/transformed/work-runtime-2.7.1/AndroidManifest.xml:140:25-85
+226            </intent-filter>
+227        </receiver>
+228
+229        <service
+229-->[androidx.room:room-runtime:2.2.5] /home/rod/.gradle/caches/transforms-3/c593b43c8faf9f6e1db14b0c9456b3c3/transformed/room-runtime-2.2.5/AndroidManifest.xml:25:9-28:40
+230            android:name="androidx.room.MultiInstanceInvalidationService"
+230-->[androidx.room:room-runtime:2.2.5] /home/rod/.gradle/caches/transforms-3/c593b43c8faf9f6e1db14b0c9456b3c3/transformed/room-runtime-2.2.5/AndroidManifest.xml:26:13-74
+231            android:directBootAware="true"
+231-->[androidx.room:room-runtime:2.2.5] /home/rod/.gradle/caches/transforms-3/c593b43c8faf9f6e1db14b0c9456b3c3/transformed/room-runtime-2.2.5/AndroidManifest.xml:27:13-43
+232            android:exported="false" />
+232-->[androidx.room:room-runtime:2.2.5] /home/rod/.gradle/caches/transforms-3/c593b43c8faf9f6e1db14b0c9456b3c3/transformed/room-runtime-2.2.5/AndroidManifest.xml:28:13-37
+233    </application>
+234
+235</manifest>

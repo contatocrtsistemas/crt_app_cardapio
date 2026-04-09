@@ -1,0 +1,12 @@
+dev.fluttercommunity.plus.connectivity.connectivity_plus-jetified-annotation-experimental-1.1.0-0 /home/rod/.gradle/caches/transforms-3/0ee9e38e81120acb405b16317f88005e/transformed/jetified-annotation-experimental-1.1.0/res
+dev.fluttercommunity.plus.connectivity.connectivity_plus-jetified-window-java-1.0.0-beta04-1 /home/rod/.gradle/caches/transforms-3/52327bdbb6080289c26b0e652865ef2f/transformed/jetified-window-java-1.0.0-beta04/res
+dev.fluttercommunity.plus.connectivity.connectivity_plus-jetified-window-1.0.0-beta04-2 /home/rod/.gradle/caches/transforms-3/78fbd64af62dbdf102ba7c817970421b/transformed/jetified-window-1.0.0-beta04/res
+dev.fluttercommunity.plus.connectivity.connectivity_plus-core-1.6.0-3 /home/rod/.gradle/caches/transforms-3/7c1d12144b2ebda7a6da3814a09658ad/transformed/core-1.6.0/res
+dev.fluttercommunity.plus.connectivity.connectivity_plus-main-4 /home/rod/.pub-cache/hosted/pub.dev/connectivity_plus-6.0.3/android/src/main/res
+dev.fluttercommunity.plus.connectivity.connectivity_plus-release-5 /home/rod/.pub-cache/hosted/pub.dev/connectivity_plus-6.0.3/android/src/release/res
+dev.fluttercommunity.plus.connectivity.connectivity_plus-pngs-6 /home/rod/Documentos/crt_app_cardapio/build/connectivity_plus/generated/res/pngs/release
+dev.fluttercommunity.plus.connectivity.connectivity_plus-resValues-7 /home/rod/Documentos/crt_app_cardapio/build/connectivity_plus/generated/res/resValues/release
+dev.fluttercommunity.plus.connectivity.connectivity_plus-rs-8 /home/rod/Documentos/crt_app_cardapio/build/connectivity_plus/generated/res/rs/release
+dev.fluttercommunity.plus.connectivity.connectivity_plus-mergeReleaseResources-9 /home/rod/Documentos/crt_app_cardapio/build/connectivity_plus/intermediates/incremental/release/mergeReleaseResources/merged.dir
+dev.fluttercommunity.plus.connectivity.connectivity_plus-mergeReleaseResources-10 /home/rod/Documentos/crt_app_cardapio/build/connectivity_plus/intermediates/incremental/release/mergeReleaseResources/stripped.dir
+dev.fluttercommunity.plus.connectivity.connectivity_plus-merged_res-11 /home/rod/Documentos/crt_app_cardapio/build/connectivity_plus/intermediates/merged_res/release

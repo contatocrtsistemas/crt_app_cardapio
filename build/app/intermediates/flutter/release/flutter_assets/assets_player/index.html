@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+	<title>frameApp</title>
+
+	<style type="text/css">
+		
+		* { 
+				margin: 0px; 
+				padding: 0px; 
+			}
+
+			@font-face {
+				src: url("fonts/Roboto-Regular.ttf");
+				font-family: 'Roboto-Regular';    
+				font-weight: normal;
+			} 
+
+			@font-face {
+				src: url("fonts/Roboto-Bold.ttf");
+				font-family: 'Roboto-Bold';    
+				font-weight: normal;
+			}
+
+			@font-face {
+				src: url("fonts/Roboto-Italic.ttf");
+				font-family: 'Roboto-Italic';    
+				font-weight: normal;
+			}
+
+			html,
+			body {
+			  height: 100%;
+			  margin: 0px; 
+				padding: 0px;
+				border: none;
+			}
+
+			body {
+				margin: 0px; 
+				font-size: 100%;
+				background: #000;
+				overflow: hidden;
+				font-family: 'Roboto-Regular';
+			}
+
+			.tela-checagem-internet {
+				 position: fixed;
+				 top: 0;
+				 height: 100vh;
+				 width: 100vw;
+				 background-color: white;
+				 z-index: 1100;
+				 border: none;
+			}
+			 .tela-checagem-internet #all-bg {
+				 position: absolute;
+				 top: 0px;
+				 height: 100%;
+				 width: 100vw;
+				 border: none;
+				 z-index: 1101;
+				 background-color: #b4c8d1;
+			}
+			 .tela-checagem-internet #logo {
+				 position: absolute;
+				 top: 50%;
+				 transform: translate(-50%, -50%);
+				 left: 50%;
+				 left: 50%;
+				 width: 100%;
+				 border: none;
+				 z-index: 1102;
+			}
+			 .tela-checagem-internet #offline {
+				 position: absolute;
+				 width: 100vw;
+				 top: 0;
+				 text-align: center;
+				 font-size: 3.5vw;
+				 background-color: #0009;
+				 color: #fff;
+				 z-index: 1103;
+				 padding-bottom: 3.5vw;
+				 
+			}
+
+			 #offline-msg {
+					padding: 3.5vw;
+			}
+
+			 .tela-checagem-internet #offline small {
+			 		display: none;
+				 color: #b4c8d1;
+			}
+
+	</style>
+
+</head>
+<body>
+
+<!-- <iframe id="iframe_app" allow='autoplay' src="about:blank" allowtransparency="true"></iframe> -->
+
+<div class="tela-checagem-internet">
+  <div id="all-bg"></div>
+  <img id="logo" src="/assets_player/icon/icon.jpg">
+  <div id="offline">
+      <div id="offline-msg">Verificando a conexão, aguarde...</div>
+      <div>
+          <small class="">
+              <div>
+                  Tentativas de reconexão: <span id="time-reconect">0</span>
+              </div>
+              <div></div>
+
+          </small>
+      </div>
+
+  </div>
+</div>
+
+
+</body>
+
+<script type="text/javascript">
+
+    const serverIp = getQueryParam('serverIp');
+    // console.log(serverIp);
+
+    // let urlLaravel = 'http://servidor:58080';
+    // let urlLaravel = 'http://192.168.0.6:58080';
+    let urlLaravel = 'http://' + serverIp + ':58080';
+
+    // flutter build apk --release
+
+    let urlLaravelParam = '/?flutter_app=true&forceLoginVen=true';
+    let up = new Date().getTime();
+    let cont = 0;
+
+
+    // As 2 vars abaixo tbm existem em >> 'index.php' de /ADMIN
+    let showConfig_sts = -1; // previne executar ações de botões e gestos na tela inicial
+    let flutter_close = 0;
+
+    let CheckNetCount = 0;
+    let checkInternetInterv;
+    checkInternet();
+    checkInternetInterv = setInterval(checkInternet, 2000); // iniciado pelo Flutter
+
+    function checkInternet() {
+
+      console.log('checkInternet...');
+
+      try{
+            var xhr = new XMLHttpRequest();
+            var up2 = new Date().getTime();
+            xhr.open('GET', urlLaravel + '/test_internet.php?up='+up2, true);
+            xhr.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
+            xhr.timeout = 4000;
+            xhr.send();
+            xhr.ontimeout = function (e) {
+                console.log('checkInternet: TIMEOUT');
+            };
+            xhr.onreadystatechange = function() {
+                if (xhr.readyState === 4 && xhr.status === 200) {
+
+                    console.log('checkInternet: ONLINE');
+                    clearInterval(checkInternetInterv); // para este intervalo
+
+                    console.log("localhost >> go website");
+                    if(cont > 2){
+                        setTimeout(function () {
+                            window.location.replace(urlLaravel + urlLaravelParam);
+                        }, 5000);
+                    }else{
+                        window.location.replace(urlLaravel + urlLaravelParam);
+                    }
+
+
+                }
+
+                if (xhr.readyState === 4 && xhr.status === 0) {
+
+                    cont++;
+
+                    if (cont >= 2) { // verifica 2x antes de informar OFFLINE, pois pode haver um dalay para o dispositivo habilitar wifi adormecido!
+                        console.log('checkInternet: OFFLINE');
+                        document.getElementById('offline-msg').textContent = 'OFFLINE - Por favor, verifique sua conexão com a Internet, ou fale com suporte!';
+                        document.querySelector('#offline small').style.display = 'block';
+
+                        document.querySelector('#time-reconect').innerText = CheckNetCount++;
+                    }
+
+                }
+
+            }
+
+        } catch (error) {
+            // console.error(error);
+            // console.log('checkInternet: ERROR');
+        }
+
+    }
+
+    function getQueryParam(param) {
+    const queryString = window.location.search.substring(1);
+    const queryParams = queryString.split('&');
+
+    for (const pair of queryParams) {
+        const [key, value] = pair.split('=');
+        if (key === param) {
+            return decodeURIComponent(value || '');
+        }
+    }
+    return null;
+}
+</script>
+
+</html>
